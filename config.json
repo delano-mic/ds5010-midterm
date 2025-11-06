@@ -1,0 +1,6 @@
+{
+  "strategy": "income",
+  "low_waste_strategy": {
+    "optimize_for_origin": "Ethiopia"
+  }
+}
